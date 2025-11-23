@@ -219,8 +219,8 @@ def parse_binlog(input_file: str, output_file: str, table_signature_file: str):
 if __name__ == '__main__':
     import sys
     
-    input_file = 'undo02.sql'
-    output_file = 'invoice_recipe_restored.sql'
+    input_file = 'additioal.sql'
+    output_file = 'additioal_restored.sql'
     table_signature_file = 'table_signature.md'
     
     # Allow command line arguments
